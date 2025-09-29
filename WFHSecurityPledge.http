@@ -1,0 +1,6 @@
+@WFHSecurityPledge_HostAddress = http://localhost:5244
+
+GET {{WFHSecurityPledge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
